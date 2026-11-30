@@ -133,6 +133,10 @@ def x_post_markdown(report: dict[str, Any]) -> str:
         "",
         "Do not post this for me. The numbers are copied from `results/metrics.json` for this run.",
         "",
+        "The cloud agent GitHub token cannot create repositories (`createRepository` returned `Resource not accessible by integration`). Create the public repo and push `main` before posting, or these links 404:",
+        "",
+        GITHUB_URL,
+        "",
         "X counts a URL as 23 characters. Raw character counts are below so you can see the fit before you post.",
         "",
     ]
