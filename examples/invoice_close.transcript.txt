@@ -1,0 +1,162 @@
+HANDOFF_EVENT {"agent_id":"scripted-alpha","payload":{"objective":"Close the November invoice batch in USD cents.","plan":[{"id":"ingest","title":"Load the invoice extract"},{"id":"dedupe","title":"Drop duplicate invoice ids"},{"id":"provisional_tax","title":"Apply the provisional tax rate"},{"id":"exemption","title":"Record the ACME tax exemption"},{"id":"fx","title":"Convert foreign amounts to USD"},{"id":"price","title":"Apply tax and credits"},{"id":"close","title":"Write the closing report"}]},"seq":1,"type":"task_started"}
+HANDOFF_EVENT {"agent_id":"scripted-alpha","payload":{"title":"Load the invoice extract"},"seq":2,"step_id":"ingest","type":"step_started"}
+HANDOFF_EVENT {"agent_id":"scripted-alpha","payload":{"key":"invoices_raw","summary":"loaded 4 invoice rows","value":[{"account":"ACME","cents":10000,"currency":"USD","id":"A1"},{"account":"ACME","cents":10000,"currency":"USD","id":"A1"},{"account":"NORTH","cents":5000,"currency":"EUR","id":"B2"},{"account":"ACME","cents":2500,"currency":"USD","id":"C3"}]},"seq":3,"step_id":"ingest","type":"artifact_written"}
+HANDOFF_EVENT {"agent_id":"scripted-alpha","payload":{"summary":"loaded 4 invoice rows"},"seq":4,"step_id":"ingest","type":"step_completed"}
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=ingest channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+HANDOFF_EVENT {"agent_id":"scripted-alpha","payload":{"title":"Drop duplicate invoice ids"},"seq":5,"step_id":"dedupe","type":"step_started"}
+HANDOFF_EVENT {"agent_id":"scripted-alpha","payload":{"key":"invoices","summary":"deduped to 3 invoices","value":[{"account":"ACME","cents":10000,"currency":"USD","id":"A1"},{"account":"NORTH","cents":5000,"currency":"EUR","id":"B2"},{"account":"ACME","cents":2500,"currency":"USD","id":"C3"}]},"seq":6,"step_id":"dedupe","type":"artifact_written"}
+HANDOFF_EVENT {"agent_id":"scripted-alpha","payload":{"summary":"deduped to 3 invoices"},"seq":7,"step_id":"dedupe","type":"step_completed"}
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=dedupe channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+HANDOFF_EVENT {"agent_id":"scripted-alpha","payload":{"title":"Apply the provisional tax rate"},"seq":8,"step_id":"provisional_tax","type":"step_started"}
+HANDOFF_EVENT {"agent_id":"scripted-alpha","payload":{"key":"tax_rate_bps","rationale":"default sales tax","value":"800"},"seq":9,"step_id":"provisional_tax","type":"decision_made"}
+HANDOFF_EVENT {"agent_id":"scripted-alpha","payload":{"key":"tax_exempt_accounts","rationale":"no exemptions recorded yet","value":""},"seq":10,"step_id":"provisional_tax","type":"decision_made"}
+HANDOFF_EVENT {"agent_id":"scripted-alpha","payload":{"text":"Is the EURUSD 1.10 rate locked for November?"},"seq":11,"step_id":"provisional_tax","type":"question_opened"}
+HANDOFF_EVENT {"agent_id":"scripted-alpha","payload":{"summary":"provisional tax is 8 percent on every account"},"seq":12,"step_id":"provisional_tax","type":"step_completed"}
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=provisional_tax channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+HANDOFF_EVENT {"agent_id":"scripted-alpha","payload":{"title":"Record the ACME tax exemption"},"seq":13,"step_id":"exemption","type":"step_started"}
+HANDOFF_EVENT {"agent_id":"scripted-alpha","payload":{"key":"tax_exempt_accounts","rationale":"finance exemption list","value":"ACME"},"seq":14,"step_id":"exemption","type":"decision_revised"}
+HANDOFF_EVENT {"agent_id":"scripted-alpha","payload":{"text":"ACME is tax exempt"},"seq":15,"step_id":"exemption","type":"constraint_added"}
+HANDOFF_EVENT {"agent_id":"scripted-alpha","payload":{"summary":"ACME is tax exempt"},"seq":16,"step_id":"exemption","type":"step_completed"}
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
+[tool] task=invoice_close step=exemption channel=stdout level=debug note=simulated_tool_output_not_state hex=0123456789abcdef
