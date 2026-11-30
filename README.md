@@ -1,4 +1,5 @@
 # Handoff brief
+Feature Addition for Roma
 
 A task log records every change and which agent made it. This library folds that log into a short state brief so a different agent can continue the task from the middle.
 
